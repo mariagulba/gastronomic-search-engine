@@ -1,0 +1,40 @@
+Restauracja
+Bistro Gliwice Polska 1
+Diety
+Weganska
+Koniec
+Posilki
+DanieGlowne, Nazwa Kotlet_schabowy ,Cena  30
+Napoj, Nazwa Kompot ,Cena  5
+Deser, Nazwa Sernik ,Cena  15
+DanieGlowne, Nazwa Pieczone_ziemniaczki ,Cena  10
+DanieGlowne, Nazwa Rosol ,Cena  8
+Koniec
+Opinie
+Ocena: 5 - Super!
+Ocena: 4 - Dobre_jedzenie
+Koniec
+Zestawy
+Zestaw: Kotlet_schabowy Pieczone_ziemniaczki Kompot 
+Koniec
+Restauracja
+Italiano Chorzow Wloska 0
+Diety
+Keto
+Weganska
+Koniec
+Posilki
+DanieGlowne, Nazwa Pizza_serowa ,Cena  30
+Napoj, Nazwa Cola ,Cena  4
+Deser, Nazwa Tiramisu ,Cena  15
+DanieGlowne, Nazwa Krem_pomidorowy ,Cena  20
+Napoj, Nazwa Aperol ,Cena  18
+DanieGlowne, Nazwa Pizza_margharita ,Cena  27
+Koniec
+Opinie
+Ocena: 3 - Slaba_obsluga
+Ocena: 5 - Dobra_pizza!
+Koniec
+Zestawy
+Zestaw: Pizza_margharita Aperol 
+Koniec
